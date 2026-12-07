@@ -11,3 +11,7 @@ Stage and run clocks measure elapsed wall time from the recorded starts. During 
 The `telemetry` branch holds the [latest observation](https://raw.githubusercontent.com/twinheterodox/rh-verification-monitor/telemetry/status.json) and dated snapshots under `samples/YYYYMMDD/HHMM.json` (UTC). The dashboard reads those public copies. Each worker’s availability and activity figures refer to the time printed on the page.
 
 In the final observation, `verified` records Core acceptance. The `complete` field records whether the optional Full pass also passed.
+
+## License
+
+Project-owned material in this repository, including the corresponding files in earlier public versions and downloads, is available under the [Apache License, Version 2.0](LICENSE). Third-party material retains its own terms. Existing license grants continue to apply.
